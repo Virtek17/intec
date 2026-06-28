@@ -1,0 +1,132 @@
+.hero {
+  background: #ffdda7;
+}
+
+.container {
+  max-width: 1390px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 5px;
+
+  padding-top: 17px;
+  margin-bottom: 187px;
+}
+
+.menu {
+  display: flex;
+  gap: 42px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+}
+
+.header__contacts {
+  display: flex;
+  flex-direction: column;
+}
+
+.header__contact-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header__phone {
+  font-weight: 700;
+}
+
+.header__callback {
+  align-self: flex-end;
+  border-bottom: 1px dashed black;
+}
+
+.hero__content {
+  position: relative;
+}
+
+.hero__title {
+  max-width: 448px;
+  padding-bottom: 259px;
+  font-weight: bold;
+  line-height: 150%;
+}
+
+.hero__image {
+  position: absolute;
+  right: -60px;
+  bottom: 0;
+  width: 60%;
+}
+
+/* Адаптация к 940px */
+@media (max-width: 940px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .header {
+    padding-top: 12px;
+    margin-bottom: 100px;
+  }
+}
+
+/* Mobile адаптация до 370px */
+@media (max-width: 370px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px 5px;
+    margin-bottom: 50px;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .header__contacts {
+    align-items: center;
+    width: 100%;
+  }
+
+  .header__contact-info {
+    gap: 5px;
+    font-size: 12px;
+  }
+
+  .header__phone {
+    font-size: 12px;
+  }
+
+  .header__callback {
+    font-size: 12px;
+    align-self: center;
+    margin-top: 10px;
+  }
+
+  .hero__title {
+    max-width: 100%;
+    padding-bottom: 80px;
+    font-size: 16px;
+  }
+
+  .hero__image {
+    width: 80%;
+    right: -20px;
+    bottom: -20px;
+  }
+
+  .filter-1,
+  .filter-2 {
+    display: none;
+  }
+}

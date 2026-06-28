@@ -1,0 +1,66 @@
+/* Общие классы для типографики и структуры */
+
+/* Заголовки карточек */
+.card-title {
+  font-weight: 600;
+  color: var(--color-3);
+  margin-bottom: 10px;
+}
+
+/* Описание карточки */
+.card-description {
+  line-height: 1.6;
+  color: var(--color-3);
+  margin-bottom: 15px;
+}
+
+/* Дата карточки */
+.card-date {
+  font-size: 13px;
+  color: var(--color-12);
+  font-family: "Montserrat", sans-serif;
+  margin-bottom: 10px;
+}
+
+/* Кнопка со стрелкой */
+.slider-button {
+  background-color: var(--coolor-10);
+  border: none;
+  cursor: pointer;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.slider-button:hover {
+  background-color: var(--color-4);
+}
+
+.slider-button__icon {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.slider-button__icon--right {
+  transform: rotate(270deg);
+}
+
+.slider-button__icon--left {
+  transform: rotate(90deg);
+}
+
+/* Ссылка с стрелкой (модификатор) */
+.link--with-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.link__arrow {
+  width: 16px;
+  height: 16px;
+}

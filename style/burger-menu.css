@@ -1,0 +1,194 @@
+/* Бургер-меню для планшетов и мобильных */
+
+.header__burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.header__burger-line {
+  width: 24px;
+  height: 2px;
+  background-color: #2d2d2d;
+  transition: all 0.3s ease;
+  display: block;
+}
+
+.header__burger.active .header__burger-line:nth-child(1) {
+  transform: rotate(45deg) translate(10px, 10px);
+}
+
+.header__burger.active .header__burger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.header__burger.active .header__burger-line:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Полноэкранное мобильное меню */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ffdda7;
+  z-index: 999;
+  display: none;
+  flex-direction: column;
+  overflow-y: auto;
+  animation: slideInMenu 0.3s ease-out;
+}
+
+.mobile-menu.active {
+  display: flex;
+}
+
+@keyframes slideInMenu {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.mobile-menu__close {
+  align-self: flex-end;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 15px 20px;
+  color: #2d2d2d;
+  font-weight: bold;
+}
+
+.mobile-menu__content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 20px;
+  flex: 1;
+}
+
+.mobile-menu__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.mobile-menu__item {
+  border-bottom: 1px solid rgba(45, 45, 45, 0.2);
+}
+
+.mobile-menu__link {
+  display: block;
+  padding: 16px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d2d2d;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.mobile-menu__link:hover {
+  color: #dc911b;
+}
+
+.mobile-menu__contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-top: 1px solid rgba(45, 45, 45, 0.2);
+  padding-top: 20px;
+  margin-top: auto;
+}
+
+.mobile-menu__contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.mobile-menu__contact-item svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: #dc911b;
+}
+
+.mobile-menu__contact-item a {
+  color: #2d2d2d;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.mobile-menu__contact-item a:hover {
+  color: #dc911b;
+}
+
+/* Показываем бургер-меню на ширине 940px и ниже */
+@media (max-width: 940px) {
+  .header__burger {
+    display: flex;
+  }
+
+  .header__menu {
+    display: none;
+  }
+
+  .header__contacts {
+    display: none;
+  }
+
+  .header {
+    justify-content: space-between;
+  }
+}
+
+/* Мобильные адаптации */
+@media (max-width: 370px) {
+  .header__burger-line {
+    width: 20px;
+    height: 2px;
+  }
+
+  .mobile-menu__close {
+    font-size: 24px;
+    padding: 12px 15px;
+  }
+
+  .mobile-menu__content {
+    gap: 30px;
+    padding: 15px;
+  }
+
+  .mobile-menu__link {
+    padding: 12px 0;
+    font-size: 14px;
+  }
+
+  .mobile-menu__contacts {
+    gap: 12px;
+  }
+
+  .mobile-menu__contact-item svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .mobile-menu__contact-item a {
+    font-size: 13px;
+  }
+}

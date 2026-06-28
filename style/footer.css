@@ -1,0 +1,137 @@
+.footer {
+  margin-top: 60px;
+  background-color: var(--color-2);
+}
+
+.footer__container {
+  padding: 30px 110px 52px 82px;
+}
+
+.footer__top {
+  padding: 30px 0 55px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer__columns {
+  display: flex;
+  gap: 160px;
+}
+
+.footer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer__list-title {
+  font-weight: bold;
+  color: var(--color-5);
+  margin-bottom: 15px;
+  font-size: 15px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer__list-item {
+  margin-bottom: 10px;
+}
+
+.footer__link {
+  text-decoration: none;
+  color: var(--color-12);
+  font-size: 14px;
+
+  transition: all 0.3s ease;
+}
+.footer__link:hover {
+  color: var(--color-4);
+}
+
+.footer__right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.footer__search-container {
+  position: relative;
+  grid-column: span 2;
+  display: flex;
+  align-items: center;
+}
+
+.footer__search {
+  background: transparent;
+  padding: 12px 40px 12px 18px;
+  border: 1px solid var(--color-5);
+  border-radius: 3px;
+  margin-bottom: 28px;
+  width: 420px;
+}
+
+.footer__btn-search {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.footer__info {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.footer__info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-5);
+  font-weight: 400;
+}
+
+.footer__info-link {
+  text-decoration: none;
+  color: var(--color-5);
+  font-size: var(--text-size-14);
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer__contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer__contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  color: var(--color-5);
+}
+
+.footer__contact-link {
+  text-decoration: none;
+  font-size: var(--text-size-16);
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer__divider {
+  height: 1px;
+  background-color: var(--color-12);
+  margin: 20px 0;
+}
+
+.footer__bottom {
+  padding-top: 55px;
+  display: flex;
+  gap: 288px;
+  align-items: center;
+}
+
+.footer__copyright {
+  color: var(--color-12);
+  font-size: 13px;
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+}

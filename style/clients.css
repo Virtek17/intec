@@ -1,0 +1,25 @@
+.clients {
+  margin-top: 65px;
+}
+
+.clients__title {
+  margin-left: 287px;
+  margin-bottom: 60px;
+}
+
+.clients__container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 0px 111px 0px 80px;
+}
+.clients__item {
+  border: 1px solid var(--color-11);
+}
+
+.client_logo {
+  max-width: 220px;
+  padding: 60px 40px;
+  display: flex;
+  justify-self: center;
+  align-self: center;
+}

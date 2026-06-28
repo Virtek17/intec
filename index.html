@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/index.css" />
+    <link rel="stylesheet" href="style/utilities.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>АМИПРОФ</title>
+  </head>
+  <body>
+    <section class="hero">
+      <div class="container">
+        <header class="header">
+          <div class="header__logo">
+            <img
+              class="header__logo-image"
+              src="./images/logo.svg"
+              alt="logo"
+            />
+          </div>
+
+          <button class="header__burger" id="burgerBtn">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+          </button>
+
+          <nav class="header__menu" id="headerMenu">
+            <ul class="menu">
+              <li class="menu__item">
+                <a class="menu__link" href="#">О нас</a>
+              </li>
+
+              <li class="menu__item">
+                <a class="menu__link" href="#">Услуги</a>
+              </li>
+
+              <li class="menu__item">
+                <a class="menu__link" href="#">Новости</a>
+              </li>
+
+              <li class="menu__item">
+                <a class="menu__link" href="#">Акции</a>
+              </li>
+
+              <li class="menu__item">
+                <a class="menu__link" href="#">Документы</a>
+              </li>
+
+              <li class="menu__item">
+                <a class="menu__link" href="#">Отзывы</a>
+              </li>
+
+              <li class="menu__item">
+                <a class="menu__link" href="#">Контакты</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header__contacts">
+            <div class="header__contact-info">
+              <div class="header__contact-icon">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 14 14"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_69_1726)">
+                    <path
+                      d="M2.81556 6.05889C3.93556 8.26 5.74 10.0567 7.94111 11.1844L9.65222 9.47333C9.86222 9.26333 10.1733 9.19333 10.4456 9.28667C11.3167 9.57444 12.2578 9.73 13.2222 9.73C13.65 9.73 14 10.08 14 10.5078V13.2222C14 13.65 13.65 14 13.2222 14C5.91889 14 0 8.08111 0 0.777778C0 0.35 0.35 0 0.777778 0H3.5C3.92778 0 4.27778 0.35 4.27778 0.777778C4.27778 1.75 4.43333 2.68333 4.72111 3.55444C4.80667 3.82667 4.74444 4.13 4.52667 4.34778L2.81556 6.05889Z"
+                      fill="#DC911B"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_69_1726">
+                      <rect width="14" height="14" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+              </div>
+
+              <div class="header__phone">+7(351)777-80-70</div>
+
+              <div class="header__contact-icon">
+                <svg
+                  width="11"
+                  height="7"
+                  viewBox="0 0 11 7"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M0.353554 0.353577L5.35355 5.35358L10.3536 0.353577"
+                    stroke="#2D2D2D"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <div class="header__callback">Заказать звонок</div>
+          </div>
+        </header>
+
+        <div class="mobile-menu" id="mobileMenu">
+          <button class="mobile-menu__close" id="closeMenuBtn">✕</button>
+
+          <div class="mobile-menu__content">
+            <ul class="mobile-menu__list">
+              <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="#">О нас</a>
+              </li>
+              <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="#">Услуги</a>
+              </li>
+              <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="#">Новости</a>
+              </li>
+              <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="#">Акции</a>
+              </li>
+              <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="#">Документы</a>
+              </li>
+              <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="#">Отзывы</a>
+              </li>
+              <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="#">Контакты</a>
+              </li>
+            </ul>
+
+            <div class="mobile-menu__contacts">
+              <div class="mobile-menu__contact-item">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 14 14"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_69_1726)">
+                    <path
+                      d="M2.81556 6.05889C3.93556 8.26 5.74 10.0567 7.94111 11.1844L9.65222 9.47333C9.86222 9.26333 10.1733 9.19333 10.4456 9.28667C11.3167 9.57444 12.2578 9.73 13.2222 9.73C13.65 9.73 14 10.08 14 10.5078V13.2222C14 13.65 13.65 14 13.2222 14C5.91889 14 0 8.08111 0 0.777778C0 0.35 0.35 0 0.777778 0H3.5C3.92778 0 4.27778 0.35 4.27778 0.777778C4.27778 1.75 4.43333 2.68333 4.72111 3.55444C4.80667 3.82667 4.74444 4.13 4.52667 4.34778L2.81556 6.05889Z"
+                      fill="#DC911B"
+                    />
+                  </g>
+                </svg>
+                <a href="tel:+73517778070">+7(351)777-80-70</a>
+              </div>
+              <div class="mobile-menu__contact-item">
+                <a href="#callback">Заказать звонок</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Охрана труда <br />
+            пожарная безопасность <br />
+            обучение сотрудников
+          </h1>
+
+          <img class="hero__image" src="./images/hero.png" alt="картинка" />
+        </div>
+      </div>
+      <div class="filter-1"></div>
+      <div class="filter-2"></div>
+    </section>
+    <main>
+      <section class="services">
+        <div class="container">
+          <h2 class="services__title">Наши услуги</h2>
+          <div class="services__list">
+            <div class="service-card">
+              <img
+                class="service-card__image"
+                src="./images/illustration-1.svg"
+                alt="image"
+              />
+              <div class="service-card__content">
+                <h3 class="service-card__title">Промышленная безопасность</h3>
+                <p class="service-card__description">
+                  Создаем и интегрируем актуальные системы безопасности,
+                  осуществляем полное сопровождение предприятий. Все услуги: от
+                  аудита до проектов "под ключ" и разработки документации на все
+                  виды объектов
+                </p>
+                <div class="service-card__actions">
+                  <button class="btn btn--outline">показать больше</button>
+                </div>
+              </div>
+            </div>
+            <div class="service-card">
+              <div class="service-card__content">
+                <h3 class="service-card__title">охрана труда</h3>
+                <p class="service-card__description">
+                  Создаем и интегрируем актуальные системы безопасности,
+                  осуществляем полное сопровождение предприятий. Все услуги: от
+                  аудита до проектов «под ключ» и разработки документации на все
+                  виды объектов.
+                </p>
+                <div class="service-card__actions">
+                  <button class="btn btn--outline">показать больше</button>
+                </div>
+              </div>
+              <img
+                class="service-card__image"
+                src="./images/illustration-2.svg"
+                alt="image"
+              />
+            </div>
+            <div class="service-card">
+              <img
+                class="service-card__image"
+                src="./images/illustration-3.svg"
+                alt="image"
+              />
+              <div class="service-card__content">
+                <h3 class="service-card__title">обучение рабочих</h3>
+                <p class="service-card__description">
+                  Создаем и интегрируем актуальные системы безопасности,
+                  осуществляем полное сопровождение предприятий. Все услуги: от
+                  аудита до проектов «под ключ» и разработки документации на все
+                  виды объектов.
+                </p>
+                <div class="service-card__actions">
+                  <button class="btn btn--outline">показать больше</button>
+                </div>
+              </div>
+            </div>
+            <div class="service-card">
+              <div class="service-card__content">
+                <h3 class="service-card__title">
+                  Обучение лиц с ограниченными <br />
+                  возможностями здоровья
+                </h3>
+                <p class="service-card__description">
+                  Создаем и интегрируем актуальные системы безопасности,
+                  осуществляем полное сопровождение предприятий. Все услуги: от
+                  аудита до проектов «под ключ» и разработки документации на все
+                  виды объектов.
+                </p>
+                <div class="service-card__actions">
+                  <button class="btn btn--outline">показать больше</button>
+                </div>
+              </div>
+              <img
+                class="service-card__image"
+                src="./images/illustration-4.svg"
+                alt="image"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews">
+        <div class="container reviews__container">
+          <div class="reviews__content">
+            <h2 class="reviews__title">Отзывы клиентов</h2>
+            <div class="reviews__slider">
+              <div class="reviews__slide">
+                <img src="images/docuement-1.png" alt="docuement" />
+              </div>
+              <div class="reviews__slide">
+                <img src="images/docuement-2.png" alt="docuement" />
+              </div>
+              <div class="reviews__slide">
+                <img src="images/docuement-3.png" alt="docuement" />
+              </div>
+            </div>
+            <div class="reviews__footer">
+              <div></div>
+              <div class="reviews__controls">
+                <button class="slider-button">
+                  <img
+                    class="slider-button__icon slider-button__icon--left"
+                    src="images/icons/arrow.svg"
+                    alt=""
+                  />
+                </button>
+                <button class="slider-button">
+                  <img
+                    class="slider-button__icon slider-button__icon--right"
+                    src="images/icons/arrow.svg"
+                    alt=""
+                  />
+                </button>
+              </div>
+              <a href="#" class="btn btn--secondary">Показать все</a>
+            </div>
+          </div>
+          <img
+            class="reviews__image"
+            src="images/illustration-5.svg"
+            alt="image"
+          />
+        </div>
+      </section>
+
+      <section class="projects">
+        <div class="container projects__container">
+          <h2 class="projects__title">Проекты</h2>
+          <div class="projects__list">
+            <div class="project_card">
+              <div class="project_card__top">
+                <h1 class="project_card__title">Название проекта 1</h1>
+                <div class="card-description project_card__description">
+                  Очень много текста примерно на три строчки, ибо больше никто
+                  читать не будет.
+                </div>
+              </div>
+              <div class="project_card__bottom">
+                <div class="card-date">12/2020</div>
+                <a class="slider-button"
+                  ><img
+                    class="slider-button__icon slider-button__icon--right"
+                    src="./images/icons/arrow.svg"
+                    alt="arrow"
+                /></a>
+              </div>
+              <div class="project_photo__container"></div>
+            </div>
+            <div class="project_card">
+              <div class="project_card__top">
+                <div class="project_card__title">Название проекта 1</div>
+                <div class="card-description project_card__description">
+                  Очень много текста примерно на три строчки, ибо больше никто
+                  читать не будет.
+                </div>
+              </div>
+              <div class="project_card__bottom">
+                <div class="card-date">12/2020</div>
+                <a class="slider-button"
+                  ><img
+                    class="slider-button__icon slider-button__icon--right"
+                    src="./images/icons/arrow.svg"
+                    alt="arrow"
+                /></a>
+              </div>
+              <div class="project_photo__container">
+                <img
+                  class="project_photo__img"
+                  src="./images/photo-1.png"
+                  alt="photo"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="projects__more">
+            <a class="link link--with-arrow" href=""
+              >ВСЕ ПРОЕКТЫ<img
+                src="./images/icons/arrow.svg"
+                alt="arrow"
+                class="link__arrow slider-button__icon--right"
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="news">
+        <div class="news__decorEl"></div>
+        <div class="container news__container">
+          <div class="news__top-content">
+            <h2 class="news__title">
+              рубрика <br />
+              важных <br />
+              новостей
+            </h2>
+            <img class="news__image" src="./images/illustration-6.svg" alt="" />
+
+            <div class="news__list">
+              <div class="news_card">
+                <h5 class="card-title">Важная новость</h5>
+                <div class="card-date">12/2020</div>
+                <p class="card-description">
+                  Очень много текст примерно на три строчки, ибо больше никто
+                  читать не будет.
+                </p>
+                <button class="slider-button">
+                  <img
+                    class="slider-button__icon slider-button__icon--right"
+                    src="./images/icons/arrow.svg"
+                    alt=""
+                  />
+                </button>
+              </div>
+              <div class="news_card">
+                <h5 class="card-title">Важная новость</h5>
+                <div class="card-date">12/2020</div>
+                <p class="card-description">
+                  Очень много текст примерно на три строчки, ибо больше никто
+                  читать не будет.
+                </p>
+                <button class="slider-button">
+                  <img
+                    class="slider-button__icon slider-button__icon--right"
+                    src="./images/icons/arrow.svg"
+                    alt=""
+                  />
+                </button>
+              </div>
+              <div class="news_card">
+                <h5 class="card-title">Важная новость</h5>
+                <div class="card-date">12/2020</div>
+                <p class="card-description">
+                  Очень много текст примерно на три строчки, ибо больше никто
+                  читать не будет.
+                </p>
+                <button class="slider-button">
+                  <img
+                    class="slider-button__icon slider-button__icon--right"
+                    src="./images/icons/arrow.svg"
+                    alt=""
+                  />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="news__bottom-content">
+            <div class="projects__more">
+              <a class="link link--with-arrow" href="">ВСЕ НОВОСТИ</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="question">
+        <div class="container question__container">
+          <h3 class="question__title">Вопросы?</h3>
+          <p class="question__text">Оставьте заявку и мы с вами свяжемся</p>
+          <div class="input__wrapper">
+            <input type="text" placeholder="Ваше имя" class="question__input" />
+            <input
+              type="text"
+              placeholder="+7 (123) 456 78 89"
+              class="question__input"
+            />
+          </div>
+          <button class="btn btn--outline question__btn">
+            оставить заявку
+          </button>
+
+          <img
+            class="question__decor-right"
+            src="./images/illustration-8.svg"
+            alt=""
+          />
+          <img
+            class="question__decor-left"
+            src="./images/illustration-7.svg"
+            alt=""
+          />
+        </div>
+      </section>
+
+      <section class="articles">
+        <div class="container">
+          <h2 class="articles__title">Полезные статьи</h2>
+          <div class="articles__list">
+            <div class="article_card">
+              <h5 class="card-title">Заголовок</h5>
+              <div class="card-date">12 февраля</div>
+              <p class="card-description">
+                Тут текст точно на несколько строк Тут текст точно на несколько
+                строк Тут текст точно на несколько строк Тут текст точно на
+                несколько строк
+              </p>
+            </div>
+            <div class="article_card">
+              <h5 class="card-title">Заголовок</h5>
+              <div class="card-date">12 февраля</div>
+              <p class="card-description">
+                Тут текст точно на несколько строк Тут текст точно на несколько
+                строк Тут текст точно на несколько строк Тут текст точно на
+                несколько строк
+              </p>
+            </div>
+            <div class="article_card">
+              <h5 class="card-title">Заголовок</h5>
+              <div class="card-date">12 февраля</div>
+              <p class="card-description">
+                Тут текст точно на несколько строк Тут текст точно на несколько
+                строк Тут текст точно на несколько строк Тут текст точно на
+                несколько строк
+              </p>
+            </div>
+            <div class="article_card">
+              <h5 class="card-title">Заголовок</h5>
+              <div class="card-date">12 февраля</div>
+              <p class="card-description">
+                Тут текст точно на несколько строк Тут текст точно на несколько
+                строк Тут текст точно на несколько строк Тут текст точно на
+                несколько строк
+              </p>
+            </div>
+          </div>
+          <div class="projects__more">
+            <a class="link link--with-arrow" href="">ВСЕ СТАТЬИ</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews">
+        <div class="container reviews__container">
+          <div class="reviews__content">
+            <h2 class="reviews__title">Сертификаты</h2>
+            <div class="reviews__slider">
+              <div class="reviews__slide">
+                <img src="images/docuement-1.png" alt="docuement" />
+              </div>
+              <div class="reviews__slide">
+                <img src="images/docuement-2.png" alt="docuement" />
+              </div>
+              <div class="reviews__slide">
+                <img src="images/docuement-3.png" alt="docuement" />
+              </div>
+            </div>
+            <div class="reviews__footer">
+              <div></div>
+              <div class="reviews__controls">
+                <button class="slider-button">
+                  <img
+                    class="slider-button__icon slider-button__icon--left"
+                    src="images/icons/arrow.svg"
+                    alt=""
+                  />
+                </button>
+                <button class="slider-button">
+                  <img
+                    class="slider-button__icon slider-button__icon--right"
+                    src="images/icons/arrow.svg"
+                    alt=""
+                  />
+                </button>
+              </div>
+              <a href="#" class="btn btn--secondary">Показать все</a>
+            </div>
+          </div>
+          <img
+            class="reviews__image"
+            src="images/illustration-9.svg"
+            alt="image"
+          />
+        </div>
+      </section>
+
+      <section class="clients">
+        <div class="container">
+          <h2 class="clients__title">Наши клиенты</h2>
+          <div class="clients__container">
+            <div class="clients__item">
+              <img
+                class="client_logo"
+                src="./images/client-1.png"
+                alt="client_logo"
+              />
+            </div>
+            <div class="clients__item">
+              <img
+                class="client_logo"
+                src="./images/client-2.png"
+                alt="client_logo"
+              />
+            </div>
+            <div class="clients__item">
+              <img
+                class="client_logo"
+                src="./images/client-3.png"
+                alt="client_logo"
+              />
+            </div>
+            <div class="clients__item">
+              <img
+                class="client_logo"
+                src="./images/client-4.png"
+                alt="client_logo"
+              />
+            </div>
+            <div class="clients__item">
+              <img
+                class="client_logo"
+                src="./images/client-3.png"
+                alt="client_logo"
+              />
+            </div>
+            <div class="clients__item">
+              <img
+                class="client_logo"
+                src="./images/client-4.png"
+                alt="client_logo"
+              />
+            </div>
+            <div class="clients__item">
+              <img
+                class="client_logo"
+                src="./images/client-5.png"
+                alt="client_logo"
+              />
+            </div>
+            <div class="clients__item">
+              <img
+                class="client_logo"
+                src="./images/client-2.png"
+                alt="client_logo"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__top">
+          <div class="footer__columns">
+            <ul class="footer__list">
+              <li class="footer__list-title">О нас</li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Новости</a>
+              </li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Статьи</a>
+              </li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Сертификаты</a>
+              </li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Склад</a>
+              </li>
+            </ul>
+
+            <ul class="footer__list">
+              <li class="footer__list-title">Каталог</li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Прайсы</a>
+              </li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Акции</a>
+              </li>
+            </ul>
+
+            <ul class="footer__list">
+              <li class="footer__list-title">Контакты</li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Новости</a>
+              </li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Статьи</a>
+              </li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Сертификаты</a>
+              </li>
+              <li class="footer__list-item">
+                <a class="footer__link" href="#">Склад</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__right">
+            <div class="footer__search-container">
+              <input class="footer__search" type="text" placeholder="Поиск" />
+              <button class="btn--search footer__btn-search">
+                <img src="./images/icons/ic-baseline-search.svg" alt="" />
+              </button>
+            </div>
+
+            <div class="footer__info">
+              <div class="footer__info-item">
+                <img src="./images/icons/ic-round-email.svg" alt="" />
+                <a class="footer__info-link" href="">hello@stkrost.ru</a>
+              </div>
+              <div class="footer__info-item">
+                <img src="./images/icons/fa-solid_map-marker-alt.svg" alt="" />
+                <a class="footer__info-link" href="">г.Челябинск</a>
+              </div>
+            </div>
+
+            <div class="footer__contacts">
+              <div class="footer__contact-item">
+                <img src="./images/icons/ic-baseline-local-phone.svg" alt="" />
+                <a class="footer__contact-link" href="">+7 (351) 700-07-71</a>
+              </div>
+              <button class="btn btn--primary">Обратный звонок</button>
+            </div>
+          </div>
+        </div>
+        <div class="footer__divider"></div>
+        <div class="footer__bottom">
+          <p class="footer__copyright">© 2020 Universe, Все права защищены</p>
+          <img
+            class="footer__logo"
+            src="./images/logo-intec.png"
+            alt="logo-intec"
+          />
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Бургер-меню
+      const burgerBtn = document.getElementById("burgerBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const closeMenuBtn = document.getElementById("closeMenuBtn");
+      const mobileMenuLinks = document.querySelectorAll(".mobile-menu__link");
+
+      // Открыть меню
+      burgerBtn.addEventListener("click", () => {
+        mobileMenu.classList.add("active");
+        burgerBtn.classList.add("active");
+        document.body.style.overflow = "hidden";
+      });
+
+      // Закрыть меню через кнопку
+      closeMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.remove("active");
+        burgerBtn.classList.remove("active");
+        document.body.style.overflow = "auto";
+      });
+
+      // Закрыть меню при клике на ссылку
+      mobileMenuLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.remove("active");
+          burgerBtn.classList.remove("active");
+          document.body.style.overflow = "auto";
+        });
+      });
+
+      // Закрыть меню при клике на контакты
+      document
+        .querySelectorAll(".mobile-menu__contact-item a")
+        .forEach((link) => {
+          link.addEventListener("click", () => {
+            mobileMenu.classList.remove("active");
+            burgerBtn.classList.remove("active");
+            document.body.style.overflow = "auto";
+          });
+        });
+    </script>
+  </body>
+</html>

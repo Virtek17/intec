@@ -1,0 +1,51 @@
+.services {
+  margin-top: 99px;
+}
+
+.services__title {
+  text-align: center;
+  margin-bottom: 60px;
+  font-weight: bold;
+}
+
+.services__list {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  padding-left: 84px;
+}
+
+.service-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 140px;
+}
+
+.service-card__image {
+  /* стили для изображения */
+}
+
+.service-card__content {
+  /* стили для контента */
+  display: flex;
+  flex-direction: column;
+  margin-top: 75px;
+}
+
+.service-card__title {
+  /* стили для заголовка */
+  margin-bottom: 34px;
+  font-weight: bold;
+  line-height: 120%;
+}
+
+.service-card__description {
+  /* стили для описания */
+  margin-bottom: 38px;
+  line-height: 150%;
+}
+
+.service-card__actions {
+  /* стили для кнопок */
+  align-self: flex-end;
+}

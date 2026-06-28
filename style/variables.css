@@ -1,0 +1,23 @@
+:root {
+  --color-1: #2d2d2d;
+  --color-2: #3e3e3d;
+  --color-3: #000000;
+  --color-4: #dc911b;
+  --color-5: #ffffff;
+  --color-6: #6f6f6e;
+  --color-7: #edeeef;
+  --color-8: #ffe0b0;
+  --color-9: #c6c6c6;
+  --coolor-10: #c4c4c4;
+  --color-11: #f2f2f2;
+  --color-12: #777e89;
+  --color-13: #fd9913;
+
+  --text-size-12: 12px;
+  --text-size-14: 14px;
+  --text-size-16: 16px;
+  --text-size-18: 18px;
+  --text-size-24: 24px;
+  --text-size-32: 32px;
+  --text-size-36: 36px;
+}
